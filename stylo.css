@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
+
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(193, 205, 206);
+padding: 12px;
+ 
+}
+
+    .card1{
+     background-color:rgb(236, 143, 3);
+  width: 300px;
+  height: 500px;
+  padding: 20px;
+
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  display: grid;
+  align-items: center;
+
+    }
+    .txt h2 {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-size: 32px;
+  color: white;}
+
+
+
+
+.btn1 {
+  justify-self: center; 
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e9ecf0;
+  color: rgb(236, 143, 3);;
+  cursor: pointer;
+}
+.btn2 {
+  justify-self: center; 
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e9ecf0;
+  color:  #03444d;
+  cursor: pointer;
+}
+.btn3 {
+  justify-self: center; 
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e9ecf0;
+  color:  rgb(3, 68, 49);
+  cursor: pointer;
+}
+    
+
+    
+
+     .card2{
+        padding: 20px;
+        background-color: #03444d;
+        display: grid;
+        align-items: center;
+    width: 18.75rem;
+    height: 500px;
+
+    }
+
+     .card3{
+        padding: 20px;
+        border-bottom-right-radius: .9375rem;
+        border-top-right-radius: .9375rem;
+        background-color: rgb(3, 68, 49);
+        display: grid;
+        align-items: center;
+    width: 18.75rem;
+    height: 500px;
+    
+
+  }
+  p, .btn1 .btn2 .btn3 {
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 15px;
+  color: white;}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    max-width: 350px;
+  }
+
+  .card1 {
+    border-radius: 10px 10px 0 0;
+  }
+  .card3 {
+    border-radius: 0 0 10px 10px;
+  }
+}
